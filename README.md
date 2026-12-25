@@ -21,7 +21,7 @@
 
 # FreeTheAI
 
-FreeTheAI is an AI model marketplace with one OpenAI-compatible API. One account and one API key reach models from many providers, including GPT, Claude, Gemini, Grok, GLM, Kimi, and MiniMax, paid per token from one wallet at each provider's listed price. Streaming, tool calling, and web search with sourced answers work across them. Also searched as *Free The AI*, *Free The Ai*, and *FreeTheAi*.
+FreeTheAI is an AI model marketplace with one OpenAI-compatible API. One account and one API key reach models from many providers, including GPT, Claude, Gemini, Grok, GLM, Kimi, and MiniMax, paid per token from one wallet at each provider's listed price. Streaming, tool calling, and web search with sourced answers work across them.
 
 > [!NOTE]
 > The free tier closed for most accounts on November 10, 2026. Read [why it closed](https://freetheai.org/blog/free-tier-closing). Requests are now paid from your wallet.
@@ -48,6 +48,8 @@ curl https://api.freetheai.org/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{"model": "glm-5.3", "messages": [{"role": "user", "content": "Hello!"}]}'
 ```
+
+For Python, install the SDK with `pip install openai`.
 
 ```python
 from openai import OpenAI

@@ -30,7 +30,7 @@ Use this skill to set up FreeTheAI for a user or another AI agent. FreeTheAI is 
 
 1. Send the user to `https://freetheai.org/signup`. They sign up with a Gmail, Outlook, Yahoo, or iCloud address, pass the security check, then confirm their email from the link FreeTheAI sends.
 2. Have them create an API key under API keys in the dashboard.
-3. Have them add funds to their wallet (from $5, crypto or card) and follow at least one provider at `https://freetheai.org/providers`. A key only uses the providers its account follows; a paid request with no money answers 402.
+3. Have them add funds to their wallet (from $5, crypto or card). A key can use every live provider of a model unless it is limited to some on the API keys page; a paid request with no money answers 402.
 4. Ask for the key only if you must write it into the user's own client config. Prefer an environment variable such as `FREETHEAI_API_KEY`.
 5. Configure the client with the base URL and auth header above.
 6. Pick a model ID from `GET /v1/models` or the models page. A model ID is the model name, for example `glm-5.3`; `<provider>/<model>` picks one provider.
@@ -87,7 +87,7 @@ Coding tools (Cline, Roo Code, Continue, Aider, OpenCode): use the OpenAI-compat
 | :--- | :--- | :--- |
 | 401 | Missing or wrong key | Check the key and the `Bearer` prefix. |
 | 402 | Not enough money in the wallet | Add funds on the dashboard. |
-| 403 | Email not confirmed, provider not followed, key limits, or a relayed request | Confirm the email, follow a provider that serves the model, check the key's limits, or call directly. |
+| 403 | Email not confirmed, the key's providers do not serve the model, key limits, or a relayed request | Confirm the email, set the key's providers to "Every provider", check the key's limits, or call directly. |
 | 404 | Unknown model ID | Use an ID from `GET /v1/models`. |
 | 429 | Too many requests at once | Wait for a running request to finish. |
 | 502 or 503 | Upstream trouble | Retry or pick another model. Quote the error ID if it keeps happening. |

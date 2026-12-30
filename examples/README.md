@@ -8,7 +8,7 @@ Get a key first:
 
 1. Create an account at [freetheai.org/signup](https://freetheai.org/signup) and confirm your email.
 2. Create a key under [API keys](https://freetheai.org/dashboard/api-keys) in your dashboard.
-3. Add funds to your wallet (from $5, crypto or card) and follow a provider at [freetheai.org/providers](https://freetheai.org/providers). Requests bill the tokens they use at the listed price.
+3. Add funds to your wallet (from $5, crypto or card). Requests bill the tokens they use at the listed price.
 
 ```bash
 export FREETHEAI_API_KEY=your_key_here

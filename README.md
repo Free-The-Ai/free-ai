@@ -33,7 +33,7 @@ FreeTheAI is an AI model marketplace with one OpenAI-compatible API. One account
 
 1. Create an account at [freetheai.org](https://freetheai.org), confirm your email, and make a key under [API keys](https://freetheai.org/dashboard/api-keys).
 2. Add funds to your wallet (from $5, crypto or card). Each request bills the tokens it used at the listed price; there is no subscription.
-3. Follow a provider on its page at [freetheai.org/providers](https://freetheai.org/providers). A key uses the providers its account follows.
+3. Pick a model at [freetheai.org/models](https://freetheai.org/models). A key can use every live provider of it. To limit a key to some providers, choose them on the [API keys page](https://freetheai.org/dashboard/api-keys).
 4. Point your app at the base URL.
 
 ```
@@ -83,7 +83,7 @@ Code you can copy is in [`examples/`](examples/README.md).
 
 ## Models
 
-The live list, with prices, context sizes, and every provider that serves each model, is at [freetheai.org/models](https://freetheai.org/models). A model ID is the model name, for example `glm-5.3`, and by default the request goes to the cheapest provider you follow. Write `<provider>/<model>` to pick one provider.
+The live list, with prices, context sizes, and every provider that serves each model, is at [freetheai.org/models](https://freetheai.org/models). A model ID is the model name, for example `glm-5.3`, and by default the request goes to the cheapest live provider. Write `<provider>/<model>` to pick one provider.
 
 ## Apps and setup guides
 
